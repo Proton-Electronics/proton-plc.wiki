@@ -1,18 +1,12 @@
-## SETUP the Arduino IDE
+![Arduino IDE](images/Screenshot%20from%202022-10-31%2018-26-27.png)
+# Using with Arduino IDE
 
-> Remember you need SETUP the Arduino IDE to support our board packages - see the previous page on how to add Proton Arduino PLC's URL to the preferences
 
-![Board Manager](images/Screenshot%20from%202022-10-29%2019-38-44.png)
-in Additional Board Manager URLs type `https://raw.githubusercontent.com/Proton-Electronics/proton-plc/main/package_proton_ArdPlc_index.json`
+* Navigate to `File`–>`Preferences` ![Board Manager](images/Screenshot%20from%202022-10-29%2019-38-44.png)
+* Copy-paste the following link to the Additional Boards Manager URLs: `https://raw.githubusercontent.com/Proton-Electronics/proton-plc/main/package_proton_ArdPlc_index.json`
 
-## Install Proton Arduino PLC Support
-
-First up, install the latest **Proton Arduino PLC Boards**  
-You can type **Proton Arduino PLC** in the top search bar, then when you see the entry, click **Install**  
-![Proton Arduino PLC](images/Screenshot%20from%202022-10-29%2019-35-45.png)
-
-## Select Proton Arduino PLC Board
-
-Now that you have added the appropriate URLs to the Arduino IDE preferences in the previous page, you can open the Boards Manager by navigating to the Tools->Board menu.
-
-![Proton Arduino PLC A5 Board](images/Screenshot%20from%202022-10-29%2019-42-05.png)
+* Press OK button
+* Then navigate to `Tools`–>`Board: 'xxxxxx'`–>`Boards Manager`
+* In the Boards Manager type `Proton` into the filter text box and search for `Proton Arduino PLC boards` ![Proton Arduino PLC](images/Screenshot%20from%202022-10-29%2019-35-45.png)
+* When found, select the latest version and install it. The installation process should be fully automated
+* When finished - check in `Tools`–>`Board: 'xxxxxx'`–> menu that you can see the `Proton Ard PLC A5 w/ ATmega328` boards there ![Proton Arduino PLC A5 Board](images/Screenshot%20from%202022-10-29%2019-42-05.png)
