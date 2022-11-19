@@ -11,4 +11,4 @@
 - When found, select the latest version and install it. The installation process should be fully automated
 - When finished - check in `Tools`–>`Board: 'xxxxxx'`–> menu that you can see the `Proton Ard PLC A5 w/ ATmega328` boards there ![Proton Arduino PLC A5 Board](images/Screenshot%20from%202022-10-29%2019-42-05.png)
 
-- [See also Proton_Arduino_PLC Class](Proton_Arduino_PLC)
+- [See also A5.h Proton_Arduino_PLC Class](A5.h)
