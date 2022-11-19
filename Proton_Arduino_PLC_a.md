@@ -17,7 +17,7 @@ Nothing.
 
 ### **Returns**
 
-The analog reading on the pin. Although it is limited to the resolution of the analog to digital converter (0-1023 for 10 bits or 0-4095 for 12 bits). Data type: int.
+The analog reading on the pin. Although it is limited to the resolution of the analog to digital converter (0-1023 for 10 bits). Data type: int.
 
 ### **Example**
 
