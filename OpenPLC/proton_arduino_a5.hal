@@ -1,0 +1,4 @@
+# HAL configuration
+# Format :
+# Board type, FQBN
+Proton Adruino PLC A5, arduino:avr:nano
