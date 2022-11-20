@@ -9,7 +9,7 @@ Who need a cheap solution for controlling industrial 24V DC equipment find it us
 
 **Microcontroller**
 
-- High-performance low-power 8-bit processor **ATmega328**
+- High-performance low-power 8-bit processor **ATmega328p**
 - Achieve up to 16 MIPS for 16 MHz clock frequency
 - 32 kB of which 2 KB used by bootloader
 - 2 kB internal SRAM
@@ -42,3 +42,9 @@ Who need a cheap solution for controlling industrial 24V DC equipment find it us
 - 2 Analog Output
 - 5 Relays Output - 5A @ 250VAC
 - 1 I2C extension for [SSD1306](https://github.com/olikraus/u8g2/wiki), ...
+
+### Software Compatible
+
+- [Arduino IDE (1.8.x or newer)](https://github.com/Proton-Electronics/proton-plc/wiki/Arduino-IDE)
+- [VSCode with PlatformIO](https://github.com/Proton-Electronics/proton-plc/wiki/Vscode-and-Platformio)
+- [OpenPLC Editor](https://github.com/Proton-Electronics/proton-plc/wiki/OpenPLC)
