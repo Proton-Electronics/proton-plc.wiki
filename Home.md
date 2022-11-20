@@ -1,3 +1,5 @@
+# Proton Arduino PLC
+
 Welcome to the matic wiki!
 The Proton Arduino PLC is a budget PLC (Programmable Logic Controller). Importantly. It's designed to be super robust but instead to use minimal components while still staying compatible with standard industrial 24V DC control systems.
 
