@@ -5,11 +5,11 @@ The Proton Arduino PLC is a budget PLC (Programmable Logic Controller). Importan
 
 Who need a cheap solution for controlling industrial 24V DC equipment find it useful.
 
-### Tech Specs of PLC A5
+### Tech Specs of A5
 
-**ATmega328** Microcontroller
+**Microcontroller**
 
-- High-performance low-power 8-bit processor
+- High-performance low-power 8-bit processor **ATmega328**
 - Achieve up to 16 MIPS for 16 MHz clock frequency
 - 32 kB of which 2 KB used by bootloader
 - 2 kB internal SRAM
