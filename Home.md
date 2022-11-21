@@ -1,6 +1,6 @@
 # Proton Arduino PLC
 
-Welcome to the matic wiki!
+Welcome to the matic wiki!  
 The Proton Arduino PLC is a budget PLC (Programmable Logic Controller). Importantly. It's designed to be super robust but instead to use minimal components while still staying compatible with standard industrial 24V DC control systems.
 
 Who need a cheap solution for controlling industrial 24V DC equipment find it useful.
@@ -46,5 +46,5 @@ Who need a cheap solution for controlling industrial 24V DC equipment find it us
 ### Software Compatible
 
 - [Arduino IDE (1.8.x or newer)](https://github.com/Proton-Electronics/proton-plc/wiki/Arduino-IDE)
-- [VSCode with PlatformIO](https://github.com/Proton-Electronics/proton-plc/wiki/Vscode-and-Platformio)
+- [VSCode with PlatformIO](https://github.com/Proton-Electronics/proton-plc/wiki/Platformio)
 - [OpenPLC Editor](https://github.com/Proton-Electronics/proton-plc/wiki/OpenPLC)
