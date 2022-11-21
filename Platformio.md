@@ -29,6 +29,13 @@ Please use `nanoatmega328new` ID for board option in `platformio.ini` (Project C
 platform = atmelavr
 framework = arduino
 board = nanoatmega328new
+
+board_build.variants_dir = ${platformio.libdeps_dir}/${this.__env__}
+board_build.variant = proton_a5
+
+lib_deps =
+  proton_a5= https://github.com/Proton-Electronics/platform_variants
+
 ```
 
 You can override default Arduino Nano ATmega328 (New Bootloader) settings per build environment using `board_***` option, where `***` is a JSON object path from board manifest nanoatmega328new.json. For example, `board_build.mcu`, `board_build.f_cpu`, etc.
@@ -38,12 +45,17 @@ You can override default Arduino Nano ATmega328 (New Bootloader) settings per bu
 platform = atmelavr
 framework = arduino
 board = nanoatmega328new
+board_build.variants_dir = ${platformio.libdeps_dir}/${this.__env__}
+board_build.variant = proton_a5
 
 ; change microcontroller
 board_build.mcu = atmega328p
 
 ; change MCU frequency
 board_build.f_cpu = 16000000L
+
+lib_deps =
+  proton_a5= https://github.com/Proton-Electronics/platform_variants
 ```
 
 ## Debugging
